@@ -1,0 +1,122 @@
+# Curriculum overzicht – per stream
+# Voeg onderwerpen toe/herschik per stream code (h4wia, v6wib, etc.)
+
+h4wia:
+  - naam: Functies en grafieken
+    beschrijving: Lineaire en kwadratische functies, transformaties
+    weken: 4
+    notities: ""
+    methode:
+      - type: tekst
+        titel: Lesaanpak functies
+        inhoud: >
+          Start met contextopgaven (grafiek aflezen), dan pas formeel.
+          Gebruik GeoGebra voor transformaties.
+      - type: link
+        titel: "GeoGebra: Kwadratische functies"
+        url: https://www.geogebra.org/m/example
+      - type: pdf
+        titel: Werkblad functies H4
+        bestand: h4wia_functies_werkblad.pdf
+  - naam: Statistiek en kansrekening
+    beschrijving: Centrummaten, spreidingsmaten, kansdiagrammen
+    weken: 5
+  - naam: Exponentiële verbanden
+    beschrijving: Groei- en vervalfuncties
+    weken: 3
+
+h4wib:
+  - naam: Functies en grafieken
+    beschrijving: Lineaire, kwadratische en hogeregraadsfuncties
+    weken: 4
+  - naam: Meetkunde met coördinaten
+    beschrijving: Afstand, midden, loodlijnen, cirkels
+    weken: 4
+  - naam: Differentiëren – introductie
+    beschrijving: Afgeleide, raaklijn, toenemend/afnemend
+    weken: 5
+
+h5wia:
+  - naam: Toegepaste analyse
+    beschrijving: Optimalisering, exponentiële modellen
+    weken: 5
+  - naam: Statistiek verdieping
+    beschrijving: Normale verdeling, toetsingstheorie
+    weken: 5
+
+h5wib:
+  - naam: Differentiëren – verdieping
+    beschrijving: Kettingregel, extreme waarden, optimalisatie
+    weken: 5
+  - naam: Goniometrie
+    beschrijving: Eenheidscirkel, sinus/cosinus, vergelijkingen
+    weken: 5
+  - naam: Integraalrekening
+    beschrijving: Oppervlakte, primitieven
+    weken: 4
+
+v4wia:
+  - naam: Functies en grafieken
+    beschrijving: Machts-, exponentiële en logaritmische functies
+    weken: 5
+  - naam: Tellen en kansrekening
+    beschrijving: Combinatoriek, kansmodellen
+    weken: 4
+  - naam: Statistiek
+    beschrijving: Verdelingen, verwachtingswaarde
+    weken: 4
+
+v4wib:
+  - naam: Functies en transformaties
+    beschrijving: Symmetrie, asymptoten, inverses
+    weken: 4
+  - naam: Differentiëren
+    beschrijving: Afgeleide, kettingregel, extreme waarden
+    weken: 6
+  - naam: Meetkunde
+    beschrijving: Vectoren, parametriseren
+    weken: 4
+
+v5wia:
+  - naam: Logaritmische functies
+    beschrijving: Rekenregels, vergelijkingen
+    weken: 4
+  - naam: Statistiek verdieping
+    beschrijving: Normale verdeling, betrouwbaarheid, toetsen
+    weken: 6
+  - naam: Differentiëren
+    beschrijving: Toepassingen, optimalisatie
+    weken: 4
+
+v5wib:
+  - naam: Integraalrekening
+    beschrijving: Primitieven, oppervlakte, inhoud
+    weken: 6
+  - naam: Goniometrie
+    beschrijving: Formules, vergelijkingen, toepassingen
+    weken: 5
+  - naam: Analytische meetkunde
+    beschrijving: Lijnen, cirkels, kegelsneden
+    weken: 4
+
+v6wia:
+  - naam: Kansverdelingen
+    beschrijving: Binomiaal, normaal, toetsen
+    weken: 5
+  - naam: Differentiaal- en integraalrekening
+    beschrijving: Toepassingen in context
+    weken: 5
+  - naam: Examenvoorbereiding
+    beschrijving: Integrale oefening
+    weken: 4
+
+v6wib:
+  - naam: Complexe analyse
+    beschrijving: Integralen, differentiaalvergelijkingen
+    weken: 5
+  - naam: Ruimtemeetkunde
+    beschrijving: Vectoren in 3D, vlakken, afstanden
+    weken: 4
+  - naam: Examenvoorbereiding
+    beschrijving: Integrale oefening
+    weken: 5
