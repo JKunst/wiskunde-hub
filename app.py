@@ -15,7 +15,8 @@ st.markdown(
     | Pagina | Doel |
     |---|---|
     | **Curriculum** | Overzicht en volgorde van onderwerpen per stream |
-    | **Taken** | Takenbank (Building Thinking Classrooms) |
+    | **BTC Taken** | Takenbank (Building Thinking Classrooms) |
     | **Toetsen** | Toetsen samenstellen en exporteren naar Word |
+    | **Jaarprogramma** | Weekplanning per stream voor 2026-2027 |
 """)
 st.info("Selecteer links een pagina om te beginnen.")

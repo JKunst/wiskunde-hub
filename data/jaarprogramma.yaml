@@ -1,0 +1,510 @@
+h4_2627: &id001
+- week_nr: 35
+  start: '2026-08-24'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Zomervakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 36
+  start: '2026-08-31'
+  type: les
+  lesdagen: 5
+  lesweek: 1
+  opmerkingen_2526: Basisrooster Periode 1 - ingangsdatum; Startdag alle leerjaren
+  vak1: Hst 1 voorkennis
+  vak2: som 1-4
+  vak3: som 4-7
+  vak4: ''
+- week_nr: 37
+  start: '2026-09-07'
+  type: les
+  lesdagen: 5
+  lesweek: 2
+  opmerkingen_2526: H4/H5 Ouderavond (pav/aula + lokalen)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 38
+  start: '2026-09-14'
+  type: les
+  lesdagen: 5
+  lesweek: 3
+  opmerkingen_2526: M3 LO2 en H4 Bsm - Sportoriëntatie (extern)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 39
+  start: '2026-09-21'
+  type: les
+  lesdagen: 5
+  lesweek: 4
+  opmerkingen_2526: Basisrooster Periode 1 - update ingangsdatum; H4/V4 ProDemos bezoek
+    Tweede Kamer - excursie maatscha
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 40
+  start: '2026-09-28'
+  type: les
+  lesdagen: 4
+  lesweek: 5
+  opmerkingen_2526: Studiedag
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 41
+  start: '2026-10-05'
+  type: les
+  lesdagen: 5
+  lesweek: 6
+  opmerkingen_2526: H4 Deze week Decaanlessen; H4 - opleidingenmarkt (HU - Eemplein)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 42
+  start: '2026-10-12'
+  type: les
+  lesdagen: 5
+  lesweek: 7
+  opmerkingen_2526: H4/V4 Verkiezingenmarkt (maatschappijleer) (aula)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 43
+  start: '2026-10-19'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Herfstvakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 44
+  start: '2026-10-26'
+  type: deels
+  lesdagen: 2
+  lesweek: null
+  opmerkingen_2526: Basisrooster Periode 1 - update ingangsdatum; Toetsweek 1 Bovenbouw
+    extra dag indien nodig; Toetswee
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 45
+  start: '2026-11-02'
+  type: deels
+  lesdagen: 1
+  lesweek: null
+  opmerkingen_2526: Toetsweek 1 Bovenbouw + M(H)2; Eind periode 1
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 46
+  start: '2026-11-09'
+  type: les
+  lesdagen: 5
+  lesweek: 8
+  opmerkingen_2526: Basisrooster Periode 2 - ingangsdatum; H4/V4 Schrijversfestival
+    (de Kolk) - 1 lesuur per klas; Deadl
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 47
+  start: '2026-11-16'
+  type: les
+  lesdagen: 5
+  lesweek: 9
+  opmerkingen_2526: Studiedag; Jubileumfeest - Kabouterhut met leerjr 1,2 / Fluor
+    met leerjr 3,4,5,6; Alle leerjaren les
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 48
+  start: '2026-11-23'
+  type: deels
+  lesdagen: 2
+  lesweek: null
+  opmerkingen_2526: Leerlingbesprekingen (muv H5/V6); H4 V4 - MEP (Model European
+    Parliament voor individuele ll)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 49
+  start: '2026-11-30'
+  type: les
+  lesdagen: 5
+  lesweek: 10
+  opmerkingen_2526: Deadline inschrijven herkansing periode 1 bovenbouw; Sinterklaas
+    (op aanvraag)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 50
+  start: '2026-12-07'
+  type: les
+  lesdagen: 5
+  lesweek: 11
+  opmerkingen_2526: Bovenbouw herkansing periode 1
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 51
+  start: '2026-12-14'
+  type: les
+  lesdagen: 7
+  lesweek: 12
+  opmerkingen_2526: Activiteitenweek; H4sp en V4sp - Spaanse film in Lieve Vrouw Theater;
+    Kerstmusical (aula)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 52
+  start: '2026-12-21'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Kerstvakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 53
+  start: '2026-12-28'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Kerstvakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 1
+  start: '2027-01-04'
+  type: les
+  lesdagen: 5
+  lesweek: 13
+  opmerkingen_2526: Basisrooster Periode 2 - update ingangsdatum; H4 V4 - MEP (Model
+    European Parliament voor individuel
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 2
+  start: '2027-01-11'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Toetsweek 2 Bovenbouw + M(H)2
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 3
+  start: '2027-01-18'
+  type: les
+  lesdagen: 5
+  lesweek: 14
+  opmerkingen_2526: Toetsweek 2 Bovenbouw extra dag indien nodig; M4-H4 - informatiemoment
+    voor de overstappers
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 4
+  start: '2027-01-25'
+  type: les
+  lesdagen: 6
+  lesweek: 15
+  opmerkingen_2526: Rotary Beroepenmarkt; Natuurkundeolympiade - bovenbouwleerlingen
+    met natuurkunde; Deadline cijfers p
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 5
+  start: '2027-02-01'
+  type: les
+  lesdagen: 5
+  lesweek: 16
+  opmerkingen_2526: Basisrooster Periode 3 - ingangsdatum; Open huis (vanaf 6e uur
+    vervallen lessen); Open huis
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 6
+  start: '2027-02-08'
+  type: les
+  lesdagen: 4
+  lesweek: 17
+  opmerkingen_2526: Activiteitenweek; M4 H4 V4 - Studiereis Dachau/München; H4 Bsm
+    - organisatie sportdagen
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 7
+  start: '2027-02-15'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Voorjaarsvakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 8
+  start: '2027-02-22'
+  type: les
+  lesdagen: 5
+  lesweek: 18
+  opmerkingen_2526: Deadline inschrijven herkansing periode 2 bovenbouw; H4/V4/V5
+    Voortgangsgesprekken
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 9
+  start: '2027-03-01'
+  type: les
+  lesdagen: 5
+  lesweek: 19
+  opmerkingen_2526: Basisrooster Periode 3 - update ingangsdatum; Bovenbouw herkansing
+    periode 2
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 10
+  start: '2027-03-08'
+  type: les
+  lesdagen: 5
+  lesweek: 20
+  opmerkingen_2526: Kunst & Vliegwerk; H4/V4 - Rechtbankbezoek - indiv LL
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 11
+  start: '2027-03-15'
+  type: les
+  lesdagen: 5
+  lesweek: 21
+  opmerkingen_2526: Schoolfotograaf (Aula)
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 12
+  start: '2027-03-22'
+  type: les
+  lesdagen: 5
+  lesweek: 22
+  opmerkingen_2526: ''
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 13
+  start: '2027-03-29'
+  type: les
+  lesdagen: 4
+  lesweek: 23
+  opmerkingen_2526: Goede vrijdag - geen les
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 14
+  start: '2027-04-05'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: 2e Paasdag; Toetsweek 3 M(H)2, M3, H4, V4, V5
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 15
+  start: '2027-04-12'
+  type: deels
+  lesdagen: 2
+  lesweek: null
+  opmerkingen_2526: Toetsweek 3 - M3, H4, V4, V5; Eind periode 3
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 16
+  start: '2027-04-19'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Meivakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 17
+  start: '2027-04-26'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Meivakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 18
+  start: '2027-05-03'
+  type: les
+  lesdagen: 5
+  lesweek: 24
+  opmerkingen_2526: Basisrooster Periode 4 - ingangsdatum; Bevrijdingsdag - Geen les;
+    Deadline inleveren cijfers periode
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 19
+  start: '2027-05-10'
+  type: les
+  lesdagen: 3
+  lesweek: 25
+  opmerkingen_2526: Hemelvaartsdag; Dag na Hemelvaart - Vrije dag
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 20
+  start: '2027-05-17'
+  type: les
+  lesdagen: 5
+  lesweek: 26
+  opmerkingen_2526: ''
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 21
+  start: '2027-05-24'
+  type: les
+  lesdagen: 4
+  lesweek: 27
+  opmerkingen_2526: 2e Pinksterdag; Deadline inschrijven herkansing periode 3 - M3/H4/V4/V5
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 22
+  start: '2027-05-31'
+  type: les
+  lesdagen: 4
+  lesweek: 28
+  opmerkingen_2526: M3 LO2 en H4 Bsm - inhaaldag Sportoriëntatie (extern); Studiedag;
+    M3/H4/V4/V5 herkansing periode 3
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 23
+  start: '2027-06-07'
+  type: les
+  lesdagen: 5
+  lesweek: 29
+  opmerkingen_2526: ''
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 24
+  start: '2027-06-14'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: M3/H4/V4 Reisweek
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 25
+  start: '2027-06-21'
+  type: les
+  lesdagen: 4
+  lesweek: 30
+  opmerkingen_2526: Deze week geen activiteiten; Toetsweek 4 Bovenbouw extra dag indien
+    nodig
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 26
+  start: '2027-06-28'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Toetsweek hele school
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 27
+  start: '2027-07-05'
+  type: les
+  lesdagen: 6
+  lesweek: 31
+  opmerkingen_2526: Activiteitenweek; M3 H3 H4 V3 V4 V5 - Multicolor-event; H4 PWS-ochtend
+    - verzamelen Aula
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 28
+  start: '2027-07-12'
+  type: les
+  lesdagen: 5
+  lesweek: 32
+  opmerkingen_2526: BB - afsluiting met mentorll incl. uitreiking rapport
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 29
+  start: '2027-07-19'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Zomervakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+- week_nr: 30
+  start: '2027-07-26'
+  type: vrij
+  lesdagen: 0
+  lesweek: null
+  opmerkingen_2526: Zomervakantie
+  vak1: ''
+  vak2: ''
+  vak3: ''
+  vak4: ''
+h4wia_2627: *id001

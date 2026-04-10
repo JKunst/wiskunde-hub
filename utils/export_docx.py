@@ -1,8 +1,18 @@
-"""Export toets to Word (.docx) format."""
+"""Export toets to Word (.docx) format with formula support."""
 import io
 from docx import Document
-from docx.shared import Pt, Cm
+from docx.shared import Pt, Cm, Inches
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from utils.math_render import has_math, render_math_line, split_paragraphs
+
+
+def add_text_or_math(doc, text: str):
+    """Add a line as text paragraph or rendered math image."""
+    if has_math(text):
+        img_buf = render_math_line(text)
+        doc.add_picture(img_buf, width=Inches(6.0))
+    else:
+        doc.add_paragraph(text)
 
 
 def export_toets(titel: str, sel, opgaven: list, tijdsduur: int = 90) -> bytes:
@@ -30,15 +40,16 @@ def export_toets(titel: str, sel, opgaven: list, tijdsduur: int = 90) -> bytes:
 
     # --- Opgaven ---
     for i, task in enumerate(opgaven, 1):
-        heading = doc.add_heading(f"Opgave {i}: {task.get('titel', '')}", level=2)
+        doc.add_heading(f"Opgave {i}: {task.get('titel', '')}", level=2)
 
         opgave_text = task.get("opgave", task.get("beschrijving", ""))
         if opgave_text:
-            doc.add_paragraph(opgave_text)
+            for line in split_paragraphs(opgave_text):
+                add_text_or_math(doc, line)
 
         doc.add_paragraph()  # spacing between questions
 
-    # --- Footer with page numbers ---
+    # --- Page setup ---
     section = doc.sections[0]
     section.top_margin = Cm(2)
     section.bottom_margin = Cm(2)

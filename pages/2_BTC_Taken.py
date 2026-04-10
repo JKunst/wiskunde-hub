@@ -7,8 +7,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from utils.filters import sidebar_filters, STREAMS
 
-st.set_page_config(page_title="Taken", layout="wide")
-st.title("Taken – Thinking Classrooms")
+st.set_page_config(page_title="BTC Taken", layout="wide")
+st.title("BTC Taken – Thinking Classrooms")
 
 sel = sidebar_filters(key_prefix="tak_")
 
@@ -118,6 +118,21 @@ else:
                 for hint in task["hints"]:
                     st.markdown(f"- {hint}")
 
+            # --- PDF export ---
+            if st.button("Exporteer naar PDF", key=f"pdf_{task_file}"):
+                try:
+                    from utils.export_pdf import export_task_pdf
+                    pdf_bytes = export_task_pdf(task)
+                    st.download_button(
+                        "Download PDF",
+                        data=pdf_bytes,
+                        file_name=f"{task_file.replace('.yaml', '')}.pdf",
+                        mime="application/pdf",
+                        key=f"dl_pdf_{task_file}",
+                    )
+                except Exception as e:
+                    st.error(f"Fout bij PDF export: {e}")
+
             # --- Rating widget ---
             st.markdown("---")
             st.markdown("**Beoordeel deze taak:**")
@@ -153,7 +168,7 @@ with st.expander("+ Nieuwe taak toevoegen"):
         titel = st.text_input("Titel")
         onderwerp = st.text_input("Onderwerp")
         beschrijving = st.text_area("Beschrijving")
-        opgave = st.text_area("Opgave (markdown)")
+        opgave = st.text_area("Opgave (gebruik $...$ voor formules, bv. $f(x) = x^2 + 3$)")
         type_keuze = st.selectbox("Type", [
             "denktaak", "oefening", "onderzoek", "modelleren", "bewijs",
         ])
