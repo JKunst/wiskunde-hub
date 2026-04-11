@@ -1,0 +1,23 @@
+titel: Kettingregel ontdekken
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = (2x + 1)^3$.
+
+
+  1. Werk $f(x)$ uit (uitschrijven). Bereken daarna $f''(x)$.
+
+  2. Bereken nu $f''(x)$ met de kettingregel.
+
+  3. Vergelijk de resultaten. Welke methode is handiger?
+
+  4. Bereken $g''(x)$ voor $g(x) = \sqrt{3x^2 + 1}$ met de kettingregel.'
+hints:
+- 'Kettingregel: als $f(x) = u^3$ met $u = 2x+1$, dan $f''(x) = 3u^2 \cdot u''$.'
+- $f'(x) = 3(2x+1)^2 \cdot 2 = 6(2x+1)^2$.
+- Schrijf $g(x) = (3x^2 + 1)^{\frac{1}{2}}$.

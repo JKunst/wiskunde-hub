@@ -1,0 +1,24 @@
+titel: De onmogelijke helling
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Bestaat er een punt op de grafiek van $f(x) = x^3 - 3x$ waar de raaklijn
+  een helling van $-4$ heeft?
+
+
+  1. Stel de vergelijking $f''(x) = -4$ op.
+
+  2. Los op en verklaar het resultaat.
+
+  3. Wat is de kleinste helling die een raaklijn aan deze grafiek kan hebben?
+
+  4. Schets $f(x)$ en $f''(x)$. Gebruik $f''(x)$ om je antwoord te bevestigen.'
+hints:
+- $f'(x) = 3x^2 - 3$.
+- $3x^2 - 3 = -4$ geeft $3x^2 = -1$. Kan dat?
+- 'Het minimum van $f''(x)$ vind je bij $x = 0$: $f''(0) = -3$.'

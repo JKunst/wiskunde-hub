@@ -1,0 +1,24 @@
+titel: Het parkeerterrein
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Een parkeerterrein van 600 m$^2$ wordt omheind met 100 m hek. Eén kant grenst
+  aan een muur (daar is geen hek nodig).
+
+
+  1. Noem de zijde evenwijdig aan de muur $x$. Druk de andere zijde uit in $x$.
+
+  2. Stel een vergelijking op voor de oppervlakte.
+
+  3. Voor welke waarde van $x$ is de oppervlakte precies 600 m$^2$?
+
+  4. Wat is de maximale oppervlakte die je kunt omheinen?'
+hints:
+- 'Hek: $x + 2y = 100$, dus $y = \frac{100 - x}{2}$.'
+- Oppervlakte $A = x \cdot y$.
+- De maximale oppervlakte vind je bij de top van de parabool.

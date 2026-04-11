@@ -1,0 +1,24 @@
+titel: De eenheidscirkel verkennen
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Op de eenheidscirkel geldt: $\cos^2(\alpha) + \sin^2(\alpha) = 1$.
+
+
+  1. Controleer dit voor $\alpha = 30°$, $60°$, $45°$.
+
+  2. Als $\sin(\alpha) = 0{,}6$ en $\alpha$ ligt in het eerste kwadrant, bereken dan
+  $\cos(\alpha)$.
+
+  3. In welk kwadrant zijn zowel sinus als cosinus negatief?
+
+  4. Hoeveel hoeken $\alpha$ (met $0° \leq \alpha < 360°$) geven $\sin(\alpha) = 0{,}5$?'
+hints:
+- $\sin(30°) = 0{,}5$, $\cos(30°) = \frac{1}{2}\sqrt{3} \approx 0{,}866$.
+- $\cos^2 = 1 - 0{,}36 = 0{,}64$, dus $\cos = 0{,}8$.
+- 'Derde kwadrant: beide negatief.'

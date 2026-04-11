@@ -1,0 +1,23 @@
+titel: Twee cirkels
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $c_1: x^2 + y^2 = 25$ en $c_2: (x-7)^2 + y^2 = 16$.
+
+
+  1. Bepaal middelpunten en stralen.
+
+  2. Bereken de afstand tussen de middelpunten.
+
+  3. Snijden de cirkels? Zo ja, bereken de snijpunten.
+
+  4. In het algemeen: wanneer snijden twee cirkels in 0, 1 of 2 punten?'
+hints:
+- '$c_1$: middelpunt $(0,0)$, $r_1 = 5$. $c_2$: middelpunt $(7,0)$, $r_2 = 4$.'
+- 'Afstand middelpunten: $d = 7$.'
+- Twee snijpunten als $|r_1 - r_2| < d < r_1 + r_2$.

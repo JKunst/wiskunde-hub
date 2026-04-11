@@ -1,0 +1,23 @@
+titel: Hogeregraads puzzelen
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^3 - 6x^2 + 11x - 6$.
+
+
+  1. Laat zien dat $x = 1$ een nulpunt is.
+
+  2. Ontbind $f(x)$ in factoren (deel door $(x - 1)$).
+
+  3. Vind alle nulpunten.
+
+  4. Schets de grafiek. Hoeveel toppen en dalen heeft een derdegraadsfunctie altijd?'
+hints:
+- $f(1) = 1 - 6 + 11 - 6 = 0$. Klopt!
+- 'Na delen: $f(x) = (x-1)(x^2 - 5x + 6)$.'
+- 'Ontbind verder: $(x-1)(x-2)(x-3)$.'

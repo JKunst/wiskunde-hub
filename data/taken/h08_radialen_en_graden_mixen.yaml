@@ -1,0 +1,25 @@
+titel: Radialen en graden mixen
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Reken om zonder rekenmachine:
+
+
+  1. $\frac{\pi}{6}$ rad naar graden; $150°$ naar radialen.
+
+  2. Bereken exact: $\sin(\frac{\pi}{3})$, $\cos(\frac{3\pi}{4})$, $\tan(\frac{5\pi}{6})$.
+
+  3. Op de eenheidscirkel: welke hoek in radialen hoort bij het punt $(-\frac{1}{2},
+  -\frac{1}{2}\sqrt{3})$?
+
+  4. Bewijs: een hoek van 1 radiaal is altijd even groot, ongeacht de straal van de
+  cirkel.'
+hints:
+- $\frac{\pi}{6} = 30°$, want $\pi = 180°$.
+- $\cos(\frac{3\pi}{4}) = -\cos(\frac{\pi}{4}) = -\frac{1}{2}\sqrt{2}$.
+- Het punt $(-\frac{1}{2}, -\frac{1}{2}\sqrt{3})$ zit in kwadrant III.

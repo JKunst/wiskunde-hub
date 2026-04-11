@@ -1,0 +1,24 @@
+titel: De afgeleide raden
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Je krijgt alleen de grafiek van $f''(x)$ (een dalparabool met nulpunten $x
+  = 1$ en $x = 5$).
+
+
+  1. Op welke intervallen stijgt $f(x)$?
+
+  2. Op welke intervallen daalt $f(x)$?
+
+  3. Waar zitten de top en het dal van $f(x)$?
+
+  4. Schets een mogelijke grafiek van $f(x)$.'
+hints:
+- $f(x)$ stijgt waar $f'(x) > 0$.
+- De parabool is negatief tussen de nulpunten.
+- Top bij $x = 1$ (van positief naar negatief), dal bij $x = 5$.

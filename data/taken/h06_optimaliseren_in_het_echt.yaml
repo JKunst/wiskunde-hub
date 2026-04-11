@@ -1,0 +1,25 @@
+titel: Optimaliseren in het echt
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Een boer wil een rechthoekig weiland omheinen met 200 meter hek langs een
+  rivier (rivierzijde geen hek nodig).
+
+
+  1. Noem de breedte $x$. Druk lengte en oppervlakte uit in $x$.
+
+  2. Bereken $A''(x)$ en vind het maximum.
+
+  3. Wat zijn de afmetingen van het optimale weiland?
+
+  4. Hoeveel procent groter is dit dan een vierkant weiland met dezelfde hoeveelheid
+  hek?'
+hints:
+- 'Hek: $2x + l = 200$, dus $l = 200 - 2x$.'
+- $A(x) = x(200 - 2x) = 200x - 2x^2$.
+- $A'(x) = 200 - 4x = 0$ geeft $x = 50$.

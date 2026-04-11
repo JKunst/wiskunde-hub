@@ -1,0 +1,24 @@
+titel: De helling van een helling
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Een weg loopt over een heuvel. Het hoogteprofiel is $h(x) = -x^3 + 6x^2$
+  voor $0 \leq x \leq 6$ (km).
+
+
+  1. Waar is de helling het steilst? (Gebruik het toenamediagram.)
+
+  2. Bereken $h''(x)$.
+
+  3. Op welke punten is de helling precies 0?
+
+  4. Schets $h(x)$ en $h''(x)$ onder elkaar. Wat valt je op?'
+hints:
+- $h'(x) = -3x^2 + 12x$.
+- $h'(x) = 0$ geeft $x = 0$ of $x = 4$.
+- Waar $h'(x) > 0$ stijgt de functie.

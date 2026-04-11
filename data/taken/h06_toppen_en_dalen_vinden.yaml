@@ -1,0 +1,23 @@
+titel: Toppen en dalen vinden
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^3 - 12x + 2$.
+
+
+  1. Bereken $f''(x)$.
+
+  2. Los $f''(x) = 0$ op.
+
+  3. Welke $x$-waarden geven een top? Welke een dal?
+
+  4. Schets de grafiek. Hoe helpt $f''(x)$ hierbij?'
+hints:
+- $f'(x) = 3x^2 - 12$.
+- $3x^2 = 12$, dus $x = \pm 2$.
+- Maak een tekentabel van $f'(x)$.

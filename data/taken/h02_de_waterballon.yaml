@@ -1,0 +1,24 @@
+titel: De waterballon
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Een waterballon wordt gevuld. Na $t$ seconden is de hoogte $h(t) = -0{,}5t^2
+  + 4t$ meter.
+
+
+  1. Wanneer raakt de ballon de grond?
+
+  2. Bereken de gemiddelde snelheid in de eerste 2 seconden.
+
+  3. Bereken de gemiddelde snelheid tussen $t = 2$ en $t = 4$.
+
+  4. Wat valt je op? Wanneer stijgt de ballon het snelst?'
+hints:
+- Gemiddelde snelheid = $\frac{\Delta h}{\Delta t}$.
+- Vergelijk de twee uitkomsten.
+- Denk aan het toenamediagram.

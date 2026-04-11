@@ -1,0 +1,23 @@
+titel: De onbekende toren
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Je staat 50 meter van een toren. De hoek naar de top is 32 graden.
+
+
+  1. Maak een schets.
+
+  2. Bereken de hoogte van de toren.
+
+  3. Je loopt 20 meter dichterbij. Wat is nu de hoek naar de top?
+
+  4. Als je de hoek wilt verdubbelen, hoeveel meter moet je dan dichterbij lopen?'
+hints:
+- Gebruik $\tan(32°) = \frac{h}{50}$.
+- 'In stap 3: $\tan(\alpha) = \frac{h}{30}$.'
+- 'Bij verdubbelen: zoek $d$ zodat $\tan(64°) = \frac{h}{d}$.'

@@ -1,0 +1,24 @@
+titel: De schuine foto
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Een fotolijst van 30 bij 20 cm hangt scheef aan de muur. De diagonaal maakt
+  een hoek van 15 graden met de horizontaal.
+
+
+  1. Bereken de lengte van de diagonaal.
+
+  2. Bereken de hoek die de diagonaal normaal maakt met de lange zijde.
+
+  3. Hoeveel graden is de lijst gedraaid ten opzichte van recht?
+
+  4. Hoe breed is de lijst nu op de muur (horizontale projectie)?'
+hints:
+- 'Diagonaal: $\sqrt{30^2 + 20^2}$.'
+- 'Hoek diagonaal met lange zijde: $\arctan(\frac{20}{30})$.'
+- De draaiing is het verschil tussen de huidige hoek en de originele hoek.

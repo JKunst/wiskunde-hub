@@ -1,0 +1,23 @@
+titel: Lijn snijdt cirkel
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: cirkel $x^2 + y^2 = 20$ en lijn $y = x + 2$.
+
+
+  1. Bereken de snijpunten.
+
+  2. Hoeveel snijpunten zijn er? Verklaar met de discriminant.
+
+  3. Bereken de lengte van de koorde (het lijnstuk tussen de snijpunten).
+
+  4. Voor welke waarde van $c$ is $y = x + c$ een raaklijn aan de cirkel?'
+hints:
+- 'Substitueer: $x^2 + (x+2)^2 = 20$.'
+- $2x^2 + 4x + 4 = 20$, dus $x^2 + 2x - 8 = 0$.
+- 'Raaklijn: $D = 0$.'

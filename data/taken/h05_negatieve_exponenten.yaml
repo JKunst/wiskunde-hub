@@ -1,0 +1,26 @@
+titel: Negatieve exponenten
+onderwerp: H5 Functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 5: Functies en vergelijkingen (Getal & Ruimte
+  havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Vereenvoudig zonder rekenmachine:
+
+
+  1. $8^{\frac{2}{3}}$
+
+  2. $27^{-\frac{1}{3}}$
+
+  3. $(\frac{1}{4})^{-\frac{3}{2}}$
+
+  4. Zoek een waarde van $x$ waarvoor $x^{\frac{3}{2}} = 64$.
+
+  5. Bewijs: $a^{-n} = \frac{1}{a^n}$ door te redeneren vanuit de rekenregels voor
+  machten.'
+hints:
+- $8^{\frac{2}{3}} = (8^{\frac{1}{3}})^2 = 2^2 = 4$.
+- $27^{-\frac{1}{3}} = \frac{1}{27^{\frac{1}{3}}} = \frac{1}{3}$.
+- '$x^{\frac{3}{2}} = 64$: neem beide kanten tot de macht $\frac{2}{3}$.'

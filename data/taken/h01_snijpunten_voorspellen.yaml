@@ -1,0 +1,23 @@
+titel: Snijpunten voorspellen
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven zijn $f(x) = 2x + 1$ en $g(x) = x^2 - 3$.
+
+
+  1. Schets beide grafieken (zonder GR).
+
+  2. Hoeveel snijpunten verwacht je? Leg uit.
+
+  3. Bereken de snijpunten algebraisch.
+
+  4. Controleer je antwoord met de schets.'
+hints:
+- 'Snijpunten: $f(x) = g(x)$.'
+- Je krijgt een kwadratische vergelijking.
+- Gebruik de discriminant om het aantal snijpunten te verklaren.

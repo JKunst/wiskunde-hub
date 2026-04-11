@@ -1,0 +1,24 @@
+titel: Raaklijnen op bestelling
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^2 - 4x + 5$.
+
+
+  1. Bepaal de vergelijking van de raaklijn in $x = 1$.
+
+  2. Bepaal de vergelijking van de raaklijn in $x = 3$.
+
+  3. Waar snijden deze twee raaklijnen elkaar?
+
+  4. Bewijs dat dit snijpunt altijd precies halverwege de twee raakpunten op de $x$-as
+  ligt, voor elke parabool $f(x) = ax^2 + bx + c$.'
+hints:
+- 'Raaklijn: $y = f''(a)(x - a) + f(a)$.'
+- $f'(x) = 2x - 4$.
+- 'Voor het bewijs: gebruik $x_1$ en $x_2$ als raakpunten.'

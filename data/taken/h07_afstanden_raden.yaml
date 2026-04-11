@@ -1,0 +1,23 @@
+titel: Afstanden raden
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven de punten $A(1, 2)$, $B(4, 6)$ en $C(7, 2)$.
+
+
+  1. Bereken $AB$, $BC$ en $AC$.
+
+  2. Is driehoek $ABC$ gelijkbenig? Gelijkzijdig? Rechthoekig?
+
+  3. Bereken de omtrek.
+
+  4. Bereken het midden van $AB$ en het midden van $BC$.'
+hints:
+- 'Afstand: $\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$.'
+- 'Midden: $\left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)$.'
+- Rechthoekig? Check met Pythagoras.

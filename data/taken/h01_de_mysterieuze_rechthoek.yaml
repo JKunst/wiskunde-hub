@@ -1,0 +1,24 @@
+titel: De mysterieuze rechthoek
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Een rechthoek heeft een omtrek van 40 cm. De lengte is 4 cm meer dan de breedte.
+
+
+  1. Stel een stelsel vergelijkingen op.
+
+  2. Los het stelsel op.
+
+  3. Bereken de oppervlakte.
+
+  4. Kan er een rechthoek bestaan met dezelfde omtrek maar een grotere oppervlakte?
+  Onderzoek dit.'
+hints:
+- Noem de lengte $l$ en de breedte $b$.
+- 'Omtrek: $2l + 2b = 40$.'
+- Probeer eens $l = b$. Wat valt je op?

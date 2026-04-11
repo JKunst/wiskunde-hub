@@ -1,0 +1,23 @@
+titel: De kortste afstand
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: punt $P(7, 3)$ en lijn $l: 3x + 4y = 12$.
+
+
+  1. Bereken de afstand van $P$ tot $l$ met de formule.
+
+  2. Controleer door het voetpunt van de loodlijn te berekenen.
+
+  3. Vind het punt op $l$ dat het dichtst bij $P$ ligt.
+
+  4. Vind het punt op $l$ dat het verst van de oorsprong ligt... bestaat dat?'
+hints:
+- Afstand = $\frac{|3(7) + 4(3) - 12|}{\sqrt{9 + 16}}$.
+- De loodlijn door $P$ heeft richtingscoefficient $\frac{4}{3}$.
+- Het punt het verst van de oorsprong op een lijn bestaat niet (lijn is oneindig).

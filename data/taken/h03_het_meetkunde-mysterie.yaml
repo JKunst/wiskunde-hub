@@ -1,0 +1,25 @@
+titel: Het meetkunde-mysterie
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'In een driehoek $ABC$ geldt: $AB = 8$, $BC = 6$, $\angle B = 120°$.
+
+
+  1. Bereken $AC$.
+
+  2. Bereken de oppervlakte.
+
+  3. Er is een punt $D$ op $AC$ zodat $BD \perp AC$. Bereken $BD$ op twee verschillende
+  manieren.
+
+  4. Bewijs dat de oppervlakte van elke driehoek met zijden $a$ en $b$ en ingesloten
+  hoek $C$ gelijk is aan $\frac{1}{2}ab\sin C$.'
+hints:
+- 'Cosinusregel: $AC^2 = 64 + 36 - 2(8)(6)\cos 120°$.'
+- Oppervlakte via $\frac{1}{2} \cdot 8 \cdot 6 \cdot \sin 120°$.
+- $BD$ is de hoogte; gebruik oppervlakte $= \frac{1}{2} \cdot AC \cdot BD$.

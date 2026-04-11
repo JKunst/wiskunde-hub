@@ -1,4 +1,4 @@
-h4_2627: &id001
+h4_2627:
 - week_nr: 35
   start: '2026-08-24'
   type: vrij
@@ -15,9 +15,9 @@ h4_2627: &id001
   lesdagen: 5
   lesweek: 1
   opmerkingen_2526: Basisrooster Periode 1 - ingangsdatum; Startdag alle leerjaren
-  vak1: Hst 1 voorkennis
-  vak2: som 1-4
-  vak3: som 4-7
+  vak1: ''
+  vak2: ''
+  vak3: ''
   vak4: ''
 - week_nr: 37
   start: '2026-09-07'
@@ -507,4 +507,3 @@ h4_2627: &id001
   vak2: ''
   vak3: ''
   vak4: ''
-h4wia_2627: *id001

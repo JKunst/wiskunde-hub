@@ -1,0 +1,25 @@
+titel: Het onmogelijke eiland
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Vanaf twee punten $A$ en $B$ op de kust (afstand 2 km) meet je de hoeken
+  naar een vuurtoren $C$ op een eiland: $\angle A = 48°$ en $\angle B = 63°$.
+
+
+  1. Bereken de afstand van $A$ tot de vuurtoren.
+
+  2. Bereken de afstand van $B$ tot de vuurtoren.
+
+  3. Bereken hoe ver de vuurtoren van de kustlijn $AB$ ligt.
+
+  4. Je wilt een brug bouwen van de kust naar de vuurtoren. Waar op de kustlijn moet
+  je beginnen om de brug zo kort mogelijk te maken?'
+hints:
+- $\angle C = 180° - 48° - 63° = 69°$.
+- 'Sinusregel: $\frac{AC}{\sin B} = \frac{AB}{\sin C}$.'
+- De kortste brug staat loodrecht op... denk na!

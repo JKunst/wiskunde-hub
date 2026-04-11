@@ -1,0 +1,25 @@
+titel: Cosinusregel detective
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Twee schepen varen vanuit dezelfde haven. Schip A vaart 15 km naar het noorden,
+  schip B vaart 20 km in de richting N60°O.
+
+
+  1. Maak een schets met de hoek tussen de routes.
+
+  2. Bereken de afstand tussen de schepen.
+
+  3. Schip A stuurt een noodsignaal. Onder welke hoek moet schip B varen om A te bereiken?
+
+  4. Er komt een derde schip dat precies halverwege A en B ligt. Hoe ver is dat schip
+  van de haven?'
+hints:
+- De hoek tussen de routes is 60°.
+- 'Cosinusregel: $c^2 = a^2 + b^2 - 2ab\cos C$.'
+- 'Voor de hoek: gebruik de sinusregel.'

@@ -1,0 +1,23 @@
+titel: De gebroken puzzel
+onderwerp: H5 Functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 5: Functies en vergelijkingen (Getal & Ruimte
+  havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = \frac{6}{x - 2} + 3$.
+
+
+  1. Wat is het domein van $f$?
+
+  2. Bereken $f(0)$, $f(4)$, $f(8)$.
+
+  3. Schets de grafiek. Welke asymptoten heeft $f$?
+
+  4. Los $f(x) = 0$ op.'
+hints:
+- $x = 2$ mag niet (noemer wordt 0).
+- 'Horizontale asymptoot: als $x \to \infty$, dan $f(x) \to 3$.'
+- 'Verticale asymptoot: $x = 2$.'

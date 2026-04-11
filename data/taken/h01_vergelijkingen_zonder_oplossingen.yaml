@@ -1,0 +1,25 @@
+titel: Vergelijkingen zonder oplossingen
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $x^2 + px + q = 0$.
+
+
+  1. Voor welke waarden van $p$ en $q$ heeft deze vergelijking precies 1 oplossing?
+
+  2. Schets in een $(p, q)$-diagram het gebied waar de vergelijking geen oplossingen
+  heeft.
+
+  3. Kies een punt op de grens van dat gebied. Welke vergelijking hoort daarbij? Wat
+  is er bijzonder aan de grafiek?
+
+  4. Hoe verandert het aantal oplossingen als je $q$ met 1 verhoogt?'
+hints:
+- 'Discriminant: $D = p^2 - 4q$.'
+- 'Precies 1 oplossing: $D = 0$, dus $q = \frac{p^2}{4}$.'
+- 'Geen oplossingen: $D < 0$, dus $q > \frac{p^2}{4}$.'

@@ -1,0 +1,24 @@
+titel: De golfmachine
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Twee geluidsgolven: $f(t) = 3\sin(4\pi t)$ en $g(t) = 3\sin(4\pi t + \frac{\pi}{3})$.
+
+
+  1. Bereken de periode en frequentie van beide golven.
+
+  2. Bereken $f(t) + g(t)$. (Hint: som-naar-productformule.)
+
+  3. Wat is de amplitude van de samengestelde golf?
+
+  4. Voor welke faseverschuiving $\phi$ wordt de samengestelde golf $f + g$ het luidst?
+  En wanneer doven ze elkaar uit?'
+hints:
+- 'Periode: $\frac{2\pi}{4\pi} = 0{,}5$ s, frequentie: 2 Hz.'
+- 'Gebruik: $\sin A + \sin B = 2\sin(\frac{A+B}{2})\cos(\frac{A-B}{2})$.'
+- 'Uitdoving: faseverschuiving $= \pi$.'

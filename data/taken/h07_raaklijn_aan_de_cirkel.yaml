@@ -1,0 +1,23 @@
+titel: Raaklijn aan de cirkel
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: cirkel $(x-2)^2 + (y-3)^2 = 13$ en punt $A(4, 6)$ op de cirkel.
+
+
+  1. Controleer dat $A$ op de cirkel ligt.
+
+  2. Bereken de helling van de straal $MA$ (met $M$ het middelpunt).
+
+  3. Bepaal de vergelijking van de raaklijn in $A$.
+
+  4. Bewijs: de raaklijn staat altijd loodrecht op de straal.'
+hints:
+- $(4-2)^2 + (6-3)^2 = 4 + 9 = 13$. Klopt!
+- 'Helling straal: $\frac{6-3}{4-2} = \frac{3}{2}$.'
+- 'Raaklijn loodrecht: helling $= -\frac{2}{3}$.'

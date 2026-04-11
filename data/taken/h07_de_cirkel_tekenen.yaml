@@ -1,0 +1,23 @@
+titel: De cirkel tekenen
+onderwerp: H7 Lijnen en cirkels
+beschrijving: 'BTC denktaak bij hoofdstuk 7: Lijnen en cirkels (Getal & Ruimte havo
+  B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $(x - 3)^2 + (y + 1)^2 = 25$.
+
+
+  1. Wat is het middelpunt? Wat is de straal?
+
+  2. Schets de cirkel.
+
+  3. Gaat de cirkel door de oorsprong? Bereken.
+
+  4. Welke punten op de cirkel liggen op de $x$-as?'
+hints:
+- Middelpunt $(3, -1)$, straal $r = 5$.
+- Door de oorsprong? $(0-3)^2 + (0+1)^2 = 9 + 1 = 10 \neq 25$.
+- 'Op de $x$-as: $y = 0$, invullen.'

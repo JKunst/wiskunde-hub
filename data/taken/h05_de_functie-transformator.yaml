@@ -1,0 +1,25 @@
+titel: De functie-transformator
+onderwerp: H5 Functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 5: Functies en vergelijkingen (Getal & Ruimte
+  havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = \frac{1}{x}$.
+
+
+  1. Beschrijf de transformatie van $f$ naar $g(x) = \frac{3}{x - 2} + 1$.
+
+  2. Geef de asymptoten van $g$.
+
+  3. Bepaal het snijpunt van de asymptoten.
+
+  4. Bewijs dat het snijpunt van de asymptoten altijd het symmetriecentrum is van
+  de getransformeerde hyperbool.'
+hints:
+- '$g(x) = 3 \cdot f(x - 2) + 1$: vermenigvuldiging, verschuiving rechts, verschuiving
+  omhoog.'
+- 'Asymptoten: $x = 2$ en $y = 1$.'
+- 'Symmetriecentrum: $(2, 1)$.'

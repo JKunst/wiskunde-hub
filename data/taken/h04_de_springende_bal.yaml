@@ -1,0 +1,23 @@
+titel: De springende bal
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Een bal wordt omhoog gegooid. De hoogte is $h(t) = -5t^2 + 20t + 2$.
+
+
+  1. Hoe hoog is de bal op $t = 0$?
+
+  2. Wanneer is de bal op zijn hoogste punt? Gebruik de topformule.
+
+  3. Hoe hoog komt de bal?
+
+  4. Wanneer raakt de bal de grond? Gebruik de $abc$-formule.'
+hints:
+- $h(0) = 2$ meter (beginhoogte).
+- Top bij $t = -\frac{b}{2a} = -\frac{20}{-10} = 2$.
+- 'Grond: $h(t) = 0$ oplossen met de $abc$-formule.'

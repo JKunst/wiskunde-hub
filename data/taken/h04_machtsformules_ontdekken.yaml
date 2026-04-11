@@ -1,0 +1,30 @@
+titel: Machtsformules ontdekken
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'De volgende tabel hoort bij een formule van de vorm $y = ax^n$:
+
+
+  | $x$ | 1 | 2 | 3 | 4 |
+
+  |---|---|---|---|---|
+
+  | $y$ | 3 | 24 | 81 | 192 |
+
+
+  1. Bepaal $n$ door het verband tussen $x$ en $y$ te onderzoeken.
+
+  2. Bepaal $a$.
+
+  3. Controleer je formule met alle punten.
+
+  4. Voorspel $y$ voor $x = 10$.'
+hints:
+- Als $x$ verdubbelt (1 naar 2), hoe verandert $y$? ($3 \to 24$, factor 8).
+- $2^n = 8$, dus $n = 3$.
+- '$y = 3x^3$. Check: $3 \cdot 2^3 = 24$. Klopt!'

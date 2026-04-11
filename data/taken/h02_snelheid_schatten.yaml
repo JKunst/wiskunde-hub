@@ -1,0 +1,30 @@
+titel: Snelheid schatten
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Een fietser rijdt een route. De afstand-tijd-tabel:
+
+
+  | $t$ (min) | 0 | 5 | 10 | 15 | 20 |
+
+  |---|---|---|---|---|---|
+
+  | $s$ (km) | 0 | 1,5 | 4 | 7 | 8 |
+
+
+  1. Bereken de gemiddelde snelheid over het hele traject.
+
+  2. In welk interval was de fietser het snelst?
+
+  3. Schets een snelheid-tijd-grafiek.
+
+  4. Hoe zou je de snelheid op $t = 10$ zo goed mogelijk kunnen schatten?'
+hints:
+- 'Gemiddelde snelheid per interval: $\frac{\Delta s}{\Delta t}$.'
+- De snelheid op een punt schat je met een raaklijn.
+- Gebruik de intervallen ervoor en erna.

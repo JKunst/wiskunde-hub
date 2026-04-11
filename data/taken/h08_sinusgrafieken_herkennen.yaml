@@ -1,0 +1,23 @@
+titel: Sinusgrafieken herkennen
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = 3\sin(2x) + 1$.
+
+
+  1. Wat is de amplitude?
+
+  2. Wat is de periode?
+
+  3. Wat is de evenwichtsstand?
+
+  4. Schets twee volledige perioden. Hoe verschilt deze grafiek van $y = \sin(x)$?'
+hints:
+- Amplitude = 3 (het getal voor sin).
+- Periode = $\frac{2\pi}{2} = \pi$.
+- 'Evenwichtsstand: $y = 1$ (het getal erbij).'

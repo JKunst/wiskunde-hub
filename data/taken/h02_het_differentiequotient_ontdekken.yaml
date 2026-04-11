@@ -1,0 +1,23 @@
+titel: Het differentiequotient ontdekken
+onderwerp: H2 Veranderingen
+beschrijving: 'BTC denktaak bij hoofdstuk 2: Veranderingen (Getal & Ruimte havo B).
+  Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^2$.
+
+
+  1. Bereken $\frac{f(3+h) - f(3)}{h}$ voor $h = 1$, $h = 0{,}1$, $h = 0{,}01$.
+
+  2. Wat gebeurt er als $h$ steeds kleiner wordt?
+
+  3. Werk $\frac{f(3+h) - f(3)}{h}$ algebraisch uit (vereenvoudig!).
+
+  4. Wat krijg je als $h \to 0$? Wat betekent dit geometrisch?'
+hints:
+- $f(3+h) = (3+h)^2 = 9 + 6h + h^2$.
+- Na vereenvoudigen krijg je $6 + h$.
+- De limiet is de helling van de raaklijn in $x = 3$.

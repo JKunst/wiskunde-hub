@@ -1,0 +1,24 @@
+titel: De raaklijnen die elkaar raken
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^2$ en het punt $P(3, 5)$ dat NIET op de parabool ligt.
+
+
+  1. Stel dat de raaklijn aan $f$ in het punt $(a, a^2)$ door $P$ gaat. Stel de vergelijking
+  op.
+
+  2. Hoeveel raaklijnen vanuit $P$ zijn er? Bereken ze.
+
+  3. Geef de vergelijkingen van alle raaklijnen.
+
+  4. Schets de situatie. Vanuit welke punten kun je precies 1 raaklijn trekken?'
+hints:
+- 'Raaklijn in $(a, a^2)$: $y = 2a(x - a) + a^2 = 2ax - a^2$.'
+- 'Door $P$: $5 = 2a \cdot 3 - a^2$, dus $a^2 - 6a + 5 = 0$.'
+- 'Precies 1 raaklijn: discriminant = 0, dus punten op de parabool zelf.'

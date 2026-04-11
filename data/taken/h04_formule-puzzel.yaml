@@ -1,0 +1,23 @@
+titel: Formule-puzzel
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'Een parabool gaat door de punten $(1, 0)$, $(5, 0)$ en $(0, 10)$.
+
+
+  1. Schrijf de functie in de vorm $y = a(x - p)(x - q)$.
+
+  2. Bepaal $a$.
+
+  3. Schrijf de functie ook in de vorm $y = a(x - d)^2 + e$.
+
+  4. Wat vertelt elke vorm je over de grafiek?'
+hints:
+- Nulpunten zijn $x = 1$ en $x = 5$, dus $y = a(x-1)(x-5)$.
+- '$(0, 10)$: $10 = a(-1)(-5) = 5a$.'
+- De topvorm geeft de top; de productform geeft de nulpunten.

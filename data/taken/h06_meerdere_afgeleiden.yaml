@@ -1,0 +1,23 @@
+titel: Meerdere afgeleiden
+onderwerp: H6 De afgeleide functie
+beschrijving: 'BTC denktaak bij hoofdstuk 6: De afgeleide functie (Getal & Ruimte
+  havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = x^4 - 8x^2$.
+
+
+  1. Bereken $f''(x)$ en vind alle extremen.
+
+  2. Bereken $f''''(x)$. Wat vertelt $f''''$ je over de extremen?
+
+  3. Vind de buigpunten van $f$.
+
+  4. Voor welke waarden van $p$ heeft $f(x) = p$ precies drie oplossingen?'
+hints:
+- $f'(x) = 4x^3 - 16x = 4x(x^2 - 4)$.
+- $f''(x) = 12x^2 - 16$. Positief = dal, negatief = top.
+- 'Buigpunten: $f''''(x) = 0$.'

@@ -10,6 +10,14 @@ from utils.filters import sidebar_filters, STREAMS
 st.set_page_config(page_title="BTC Taken", layout="wide")
 st.title("BTC Taken – Thinking Classrooms")
 
+# --- Pepper icons for difficulty ---
+PEPPER = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16" style="vertical-align:middle;"><path d="M9.5 1.5c.3 0 .6.2.7.5.2.5 0 1-.3 1.3-.1.1-.2.2-.2.4 0 .3.2.5.5.5h.3c.8 0 1.5.7 1.5 1.5 0 .4-.2.8-.4 1.1C10.4 8.5 9 11 7.5 13c-.4.5-.9.8-1.5.8-1.1 0-2-.6-2.5-1.5C2.5 10.5 2 8 2.5 6c.3-1.2 1-2.2 2-2.8.5-.3 1-.5 1.5-.5.3 0 .5-.1.7-.3.3-.3.5-.7.5-1.1 0-.5.3-.8.5-.8z" fill="#cc0000"/><path d="M9.2 2.3c0-.2.1-.3.3-.3s.3.1.3.3c0 .3-.1.5-.2.7-.2.2-.3.5-.3.8 0 .6.4 1 1 1h.3c.5 0 1 .4 1 1 0 .3-.1.5-.3.8" fill="none" stroke="#006600" stroke-width=".8"/></svg>'
+
+
+def peppers(level):
+    n = int(level) if level else 0
+    return PEPPER * max(n, 0)
+
 sel = sidebar_filters(key_prefix="tak_")
 
 # --- Paths ---
@@ -66,6 +74,16 @@ ratings = load_ratings()
 # Filter tasks matching current stream
 matching = [t for t in tasks if sel.code in t.get("streams", [])]
 
+# --- Chapter filter ---
+onderwerpen = sorted(set(t.get("onderwerp", "Overig") for t in matching))
+if onderwerpen:
+    gekozen = st.multiselect(
+        "Filter op hoofdstuk",
+        onderwerpen,
+        default=onderwerpen,
+    )
+    matching = [t for t in matching if t.get("onderwerp", "Overig") in gekozen]
+
 # Sort by average rating (highest first)
 matching.sort(key=lambda t: avg_rating(ratings, t["_file"]), reverse=True)
 
@@ -92,7 +110,7 @@ else:
             ">
                 <strong>{task.get('titel', 'Naamloos')}</strong>
                 &nbsp;|&nbsp; {task.get('onderwerp', '–')}
-                &nbsp;|&nbsp; {task.get('moeilijkheid', '–')}
+                &nbsp;|&nbsp; {peppers(task.get('moeilijkheid', 0))}
                 &nbsp;|&nbsp; Beoordeling: {avg:.1f}/5 ({count}x)
             </div>""",
             unsafe_allow_html=True,
@@ -108,7 +126,7 @@ else:
             with col2:
                 st.markdown("**Meta**")
                 st.write(f"Type: {task.get('type', '–')}")
-                st.write(f"Moeilijkheid: {task.get('moeilijkheid', '–')}")
+                st.markdown(f"Moeilijkheid: {peppers(task.get('moeilijkheid', 0))}", unsafe_allow_html=True)
                 st.write(f"Onderwerp: {task.get('onderwerp', '–')}")
                 streams = ", ".join(task.get("streams", []))
                 st.write(f"Streams: {streams}")

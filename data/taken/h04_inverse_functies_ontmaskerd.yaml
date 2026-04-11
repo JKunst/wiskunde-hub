@@ -1,0 +1,23 @@
+titel: Inverse functies ontmaskerd
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = \frac{2x + 3}{x - 1}$ met $x \neq 1$.
+
+
+  1. Bereken $f(2)$, $f(5)$, $f(0)$.
+
+  2. Los $f(x) = 5$ op.
+
+  3. Bepaal de inverse functie $f^{-1}(x)$.
+
+  4. Wat valt je op als je $f(f^{-1}(x))$ uitrekent? Bewijs dat dit altijd geldt.'
+hints:
+- 'Inverse: los $y = \frac{2x+3}{x-1}$ op naar $x$.'
+- $y(x-1) = 2x+3$, dus $yx - y = 2x + 3$.
+- $f(f^{-1}(x)) = x$ voor alle $x$ in het domein.

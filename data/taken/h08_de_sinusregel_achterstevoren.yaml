@@ -1,0 +1,25 @@
+titel: De sinusregel achterstevoren
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Gegeven: $f(x) = a\sin(b(x - c)) + d$ gaat door de punten $(0, 5)$, $(\frac{\pi}{4},
+  8)$, $(\frac{\pi}{2}, 5)$, $(\frac{3\pi}{4}, 2)$.
+
+
+  1. Bepaal de evenwichtsstand $d$.
+
+  2. Bepaal de amplitude $a$.
+
+  3. Bepaal de periode en dus $b$.
+
+  4. Bepaal de faseverschuiving $c$. Schrijf de volledige formule.'
+hints:
+- $d = \frac{\max + \min}{2} = \frac{8 + 2}{2} = 5$.
+- $a = \frac{\max - \min}{2} = 3$.
+- 'Van max naar min is een halve periode: $\frac{\pi}{4}$ tot $\frac{3\pi}{4}$, halve
+  periode $= \frac{\pi}{2}$.'

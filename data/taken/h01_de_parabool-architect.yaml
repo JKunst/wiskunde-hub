@@ -1,0 +1,27 @@
+titel: De parabool-architect
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Ontwerp een kwadratische functie $f(x) = ax^2 + bx + c$ die voldoet aan:
+
+  - De grafiek gaat door $(0, 3)$ en $(4, 3)$
+
+  - De top ligt onder de $x$-as
+
+
+  1. Bepaal $c$.
+
+  2. Gebruik symmetrie om een verband tussen $a$ en $b$ te vinden.
+
+  3. Welke extra eis levert de voorwaarde over de top op?
+
+  4. Geef minstens twee verschillende functies die voldoen.'
+hints:
+- $f(0) = c = 3$.
+- Symmetrieas ligt bij $x = 2$, dus $-\frac{b}{2a} = 2$.
+- De top $f(2)$ moet negatief zijn.

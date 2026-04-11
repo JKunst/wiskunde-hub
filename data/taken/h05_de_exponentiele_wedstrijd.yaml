@@ -1,0 +1,27 @@
+titel: De exponentiële wedstrijd
+onderwerp: H5 Functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 5: Functies en vergelijkingen (Getal & Ruimte
+  havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Twee bacteriekolonies groeien:
+
+  - Kolonie A: $N_A(t) = 100 \cdot 2^t$ (verdubbeling per uur)
+
+  - Kolonie B: $N_B(t) = 500 \cdot 1{,}5^t$
+
+
+  1. Welke kolonie is groter op $t = 0$?
+
+  2. Wanneer haalt kolonie A kolonie B in?
+
+  3. Los dit op met logaritmen.
+
+  4. Na hoeveel uur is kolonie A tien keer zo groot als B?'
+hints:
+- $100 \cdot 2^t = 500 \cdot 1{,}5^t$.
+- $(\frac{2}{1{,}5})^t = 5$, dus $t = \frac{\log 5}{\log \frac{4}{3}}$.
+- 'Tien keer zo groot: $100 \cdot 2^t = 10 \cdot 500 \cdot 1{,}5^t$.'

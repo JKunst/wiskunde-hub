@@ -1,0 +1,24 @@
+titel: De doos zonder deksel
+onderwerp: H4 Werken met formules
+beschrijving: 'BTC denktaak bij hoofdstuk 4: Werken met formules (Getal & Ruimte havo
+  B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Uit een vierkant vel karton (zijde 20 cm) knip je uit elke hoek een vierkantje
+  van $x$ bij $x$ cm en vouwt de randen omhoog tot een doos.
+
+
+  1. Druk het volume $V$ uit in $x$.
+
+  2. Voor welke waarden van $x$ is dit zinvol?
+
+  3. Bereken $V''(x)$ en vind de waarde van $x$ waarvoor $V$ maximaal is.
+
+  4. Wat is het maximale volume? Vergelijk met het volume als $x = 1$ en $x = 5$.'
+hints:
+- $V(x) = x(20 - 2x)^2$.
+- $0 < x < 10$.
+- $V'(x) = 0$ geeft een derdegraadsvergelijking.

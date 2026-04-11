@@ -1,0 +1,24 @@
+titel: Goniometrische vergelijkingen
+onderwerp: H8 Goniometrische functies en vergelijkingen
+beschrijving: 'BTC denktaak bij hoofdstuk 8: Goniometrische functies en vergelijkingen
+  (Getal & Ruimte havo B). Niveau: spicy.'
+type: denktaak
+moeilijkheid: 3
+streams:
+- h4wib
+- h5wib
+opgave: 'Los op voor $0 \leq x < 2\pi$:
+
+
+  1. $2\sin(x) - 1 = 0$
+
+  2. $\cos(2x) = \frac{1}{2}$
+
+  3. $2\sin^2(x) - \sin(x) - 1 = 0$
+
+  4. Hoeveel oplossingen heeft $\sin(nx) = \frac{1}{2}$ op $[0, 2\pi)$? Onderzoek
+  voor $n = 1, 2, 3$. Zie je een patroon?'
+hints:
+- '$\sin(x) = \frac{1}{2}$: $x = \frac{\pi}{6}$ en $x = \frac{5\pi}{6}$.'
+- 'Bij $\cos(2x) = \frac{1}{2}$: eerst $2x$ oplossen, dan delen door 2.'
+- 'Bij opgave 3: substitueer $u = \sin(x)$.'

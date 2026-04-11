@@ -1,0 +1,23 @@
+titel: Driehoeken meten zonder meetlat
+onderwerp: H3 Meetkunde
+beschrijving: 'BTC denktaak bij hoofdstuk 3: Meetkunde (Getal & Ruimte havo B). Niveau:
+  mild.'
+type: denktaak
+moeilijkheid: 1
+streams:
+- h4wib
+- h5wib
+opgave: 'In driehoek $ABC$: $\angle A = 40°$, $\angle B = 75°$, $AB = 12$ cm.
+
+
+  1. Bereken $\angle C$.
+
+  2. Bereken $BC$ met de sinusregel.
+
+  3. Bereken de oppervlakte van de driehoek.
+
+  4. Hoeveel van zulke driehoeken passen er in een vierkant van 20 bij 20 cm?'
+hints:
+- $\angle C = 180° - 40° - 75° = 65°$.
+- 'Sinusregel: $\frac{BC}{\sin A} = \frac{AB}{\sin C}$.'
+- 'Oppervlakte: $\frac{1}{2} \cdot AB \cdot BC \cdot \sin B$.'

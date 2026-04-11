@@ -1,0 +1,23 @@
+titel: Geheime codes met stelsels
+onderwerp: H1 Lineaire en kwadratische vormen
+beschrijving: 'BTC denktaak bij hoofdstuk 1: Lineaire en kwadratische vormen (Getal
+  & Ruimte havo B). Niveau: medium.'
+type: denktaak
+moeilijkheid: 2
+streams:
+- h4wib
+- h5wib
+opgave: 'Drie vrienden kopen samen fruit. De eerste koopt 2 appels en 3 peren voor
+  4,10 euro. De tweede koopt 1 appel en 2 peren voor 2,50 euro.
+
+
+  1. Stel een stelsel op en los op.
+
+  2. De derde vriend koopt 5 appels en 1 peer. Hoeveel betaalt hij?
+
+  3. Verzin zelf een situatie met drie onbekenden. Hoeveel vergelijkingen heb je dan
+  minimaal nodig?'
+hints:
+- Noem de prijs van een appel $a$ en een peer $p$.
+- Gebruik substitutie of eliminatie.
+- Bij drie onbekenden heb je drie vergelijkingen nodig.
