@@ -18,5 +18,7 @@ st.markdown(
     | **BTC Taken** | Takenbank (Building Thinking Classrooms) |
     | **Toetsen** | Toetsen samenstellen en exporteren naar Word |
     | **Jaarprogramma** | Weekplanning per stream voor 2026-2027 |
+    | **Vaardigheden** | I do You do |
+	
 """)
 st.info("Selecteer links een pagina om te beginnen.")
