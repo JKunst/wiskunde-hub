@@ -1,0 +1,19 @@
+hoofdstuk: 4
+hoofdstuk_naam: H4 Werken met formules
+vaardigheid: 'Kwadratisch haakjes uitwerken: $y = a(x-p)^2 + q$'
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Schrijf $y = 2(x - 3)^2 - 5$ in de vorm $y = ax^2 + bx + c$.
+  ido_uitwerking: '$y = 2(x^2 - 6x + 9) - 5$
+
+    $y = 2x^2 - 12x + 18 - 5$
+
+    $y = 2x^2 - 12x + 13$'
+  youdo: Schrijf $y = 3(x + 2)^2 - 7$ in de vorm $y = ax^2 + bx + c$.
+  youdo_uitwerking: '$y = 3(x^2 + 4x + 4) - 7$
+
+    $y = 3x^2 + 12x + 12 - 7$
+
+    $y = 3x^2 + 12x + 5$'

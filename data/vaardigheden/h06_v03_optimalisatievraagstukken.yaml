@@ -1,0 +1,23 @@
+hoofdstuk: 6
+hoofdstuk_naam: H6 De afgeleide functie
+vaardigheid: Optimalisatievraagstukken
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Een rechthoek heeft omtrek 20 cm. Maximaliseer de oppervlakte.
+  ido_uitwerking: '$2l + 2b = 20$, dus $b = 10 - l$
+
+    $A = l(10 - l) = 10l - l^2$
+
+    $A''(l) = 10 - 2l = 0$, dus $l = 5$
+
+    $b = 5$, $A_{max} = 25$ cm$^2$'
+  youdo: Een rechthoek heeft omtrek 36 cm. Maximaliseer de oppervlakte.
+  youdo_uitwerking: '$b = 18 - l$
+
+    $A = l(18 - l) = 18l - l^2$
+
+    $A''(l) = 18 - 2l = 0$, dus $l = 9$
+
+    $b = 9$, $A_{max} = 81$ cm$^2$'

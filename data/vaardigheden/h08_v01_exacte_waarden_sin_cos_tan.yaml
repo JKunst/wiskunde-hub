@@ -1,0 +1,23 @@
+hoofdstuk: 8
+hoofdstuk_naam: H8 Goniometrische functies en vergelijkingen
+vaardigheid: Exacte waarden sin/cos/tan
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Bereken exact: $\sin(150°)$, $\cos(210°)$, $\tan(315°)$.'
+  ido_uitwerking: '$\sin(150°) = \sin(180° - 30°) = \sin(30°) = \frac{1}{2}$
+
+
+    $\cos(210°) = -\cos(30°) = -\frac{1}{2}\sqrt{3}$
+
+
+    $\tan(315°) = \tan(-45°) = -1$'
+  youdo: 'Bereken exact: $\sin(240°)$, $\cos(330°)$, $\tan(120°)$.'
+  youdo_uitwerking: '$\sin(240°) = -\sin(60°) = -\frac{1}{2}\sqrt{3}$
+
+
+    $\cos(330°) = \cos(30°) = \frac{1}{2}\sqrt{3}$
+
+
+    $\tan(120°) = -\tan(60°) = -\sqrt{3}$'

@@ -1,0 +1,29 @@
+hoofdstuk: 5
+hoofdstuk_naam: H5 Functies en vergelijkingen
+vaardigheid: Exponentiële vergelijkingen oplossen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Los op: $3 \cdot 2^x = 48$.'
+  ido_uitwerking: '$2^x = 16$
+
+    $2^x = 2^4$
+
+    $x = 4$'
+  youdo: 'Los op: $5 \cdot 3^x = 405$.'
+  youdo_uitwerking: '$3^x = 81$
+
+    $3^x = 3^4$
+
+    $x = 4$'
+- ido: 'Los op: $2^{x+1} = 5$.'
+  ido_uitwerking: '$x + 1 = \log_2(5) = \frac{\log 5}{\log 2}$
+
+
+    $x = \frac{\log 5}{\log 2} - 1 \approx 2,322 - 1 = 1,322$'
+  youdo: 'Los op: $3^{2x} = 20$.'
+  youdo_uitwerking: '$2x = \log_3(20) = \frac{\log 20}{\log 3}$
+
+
+    $x = \frac{\log 20}{2\log 3} \approx \frac{1,301}{0,954} \approx 1,363$'

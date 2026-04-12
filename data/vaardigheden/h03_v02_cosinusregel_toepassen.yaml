@@ -1,0 +1,21 @@
+hoofdstuk: 3
+hoofdstuk_naam: H3 Meetkunde
+vaardigheid: Cosinusregel toepassen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'In $\triangle ABC$: $a = 7$, $b = 5$, $\angle C = 50°$. Bereken $c$.'
+  ido_uitwerking: '$c^2 = a^2 + b^2 - 2ab\cos C$
+
+    $c^2 = 49 + 25 - 70\cos 50°$
+
+    $c^2 = 74 - 44,99 = 29,01$
+
+    $c \approx 5,39$'
+  youdo: 'In $\triangle PQR$: $p = 9$, $q = 6$, $\angle R = 65°$. Bereken $r$.'
+  youdo_uitwerking: '$r^2 = 81 + 36 - 108\cos 65°$
+
+    $r^2 = 117 - 45,63 = 71,37$
+
+    $r \approx 8,45$'

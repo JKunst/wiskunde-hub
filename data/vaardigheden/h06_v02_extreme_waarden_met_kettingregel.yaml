@@ -1,0 +1,21 @@
+hoofdstuk: 6
+hoofdstuk_naam: H6 De afgeleide functie
+vaardigheid: Extreme waarden met kettingregel
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bepaal de extremen van $f(x) = (x^2 - 4)^2$.
+  ido_uitwerking: '$f''(x) = 2(x^2-4) \cdot 2x = 4x(x^2-4)$
+
+    $f''(x) = 0$: $x = 0$, $x = 2$, $x = -2$
+
+
+    $f(0) = 16$ (max), $f(\pm 2) = 0$ (min)'
+  youdo: Bepaal de extremen van $f(x) = (x^2 - 9)^2$.
+  youdo_uitwerking: '$f''(x) = 2(x^2-9) \cdot 2x = 4x(x^2-9)$
+
+    $f''(x) = 0$: $x = 0$, $x = 3$, $x = -3$
+
+
+    $f(0) = 81$ (max), $f(\pm 3) = 0$ (min)'

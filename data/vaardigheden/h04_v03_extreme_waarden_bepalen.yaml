@@ -1,0 +1,21 @@
+hoofdstuk: 4
+hoofdstuk_naam: H4 Werken met formules
+vaardigheid: Extreme waarden bepalen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bepaal de extreme waarden van $f(x) = x^3 - 3x^2 + 4$.
+  ido_uitwerking: '$f''(x) = 3x^2 - 6x = 3x(x - 2)$
+
+    $f''(x) = 0$: $x = 0$ of $x = 2$
+
+
+    $f(0) = 4$ (max), $f(2) = 8 - 12 + 4 = 0$ (min)'
+  youdo: Bepaal de extreme waarden van $f(x) = x^3 - 6x^2 + 9x + 1$.
+  youdo_uitwerking: '$f''(x) = 3x^2 - 12x + 9 = 3(x-1)(x-3)$
+
+    $f''(x) = 0$: $x = 1$ of $x = 3$
+
+
+    $f(1) = 1 - 6 + 9 + 1 = 5$ (max), $f(3) = 27 - 54 + 27 + 1 = 1$ (min)'

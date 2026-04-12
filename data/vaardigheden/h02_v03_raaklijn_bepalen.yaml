@@ -1,0 +1,21 @@
+hoofdstuk: 2
+hoofdstuk_naam: H2 Veranderingen
+vaardigheid: Raaklijn bepalen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bepaal de raaklijn aan $f(x) = x^2 - 3x$ in $x = 2$.
+  ido_uitwerking: '$f(2) = 4 - 6 = -2$
+
+    $f''(x) = 2x - 3$, dus $f''(2) = 1$
+
+
+    Raaklijn: $y = 1 \cdot (x - 2) + (-2) = x - 4$'
+  youdo: Bepaal de raaklijn aan $f(x) = x^2 + 2x$ in $x = 3$.
+  youdo_uitwerking: '$f(3) = 9 + 6 = 15$
+
+    $f''(x) = 2x + 2$, dus $f''(3) = 8$
+
+
+    Raaklijn: $y = 8(x - 3) + 15 = 8x - 9$'

@@ -1,0 +1,39 @@
+hoofdstuk: 1
+hoofdstuk_naam: H1 Lineaire en kwadratische vormen
+vaardigheid: Kwadratische vergelijkingen oplossen (abc-formule)
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Los op: $x^2 - 5x + 6 = 0$'
+  ido_uitwerking: '$D = 25 - 24 = 1$
+
+
+    $x = \frac{5 \pm 1}{2}$
+
+
+    $x = 3$ of $x = 2$'
+  youdo: 'Los op: $x^2 - 7x + 10 = 0$'
+  youdo_uitwerking: '$D = 49 - 40 = 9$
+
+
+    $x = \frac{7 \pm 3}{2}$
+
+
+    $x = 5$ of $x = 2$'
+- ido: 'Los op: $2x^2 + 3x - 5 = 0$'
+  ido_uitwerking: '$D = 9 + 40 = 49$
+
+
+    $x = \frac{-3 \pm 7}{4}$
+
+
+    $x = 1$ of $x = -2,5$'
+  youdo: 'Los op: $3x^2 - 2x - 8 = 0$'
+  youdo_uitwerking: '$D = 4 + 96 = 100$
+
+
+    $x = \frac{2 \pm 10}{6}$
+
+
+    $x = 2$ of $x = -\frac{4}{3}$'

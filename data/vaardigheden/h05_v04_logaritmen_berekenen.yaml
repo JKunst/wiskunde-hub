@@ -1,0 +1,31 @@
+hoofdstuk: 5
+hoofdstuk_naam: H5 Functies en vergelijkingen
+vaardigheid: Logaritmen berekenen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Bereken:
+
+    a) $\log_2(64)$
+
+    b) $\log(0,01)$
+
+    c) $\log_5(\frac{1}{25})$'
+  ido_uitwerking: 'a) $\log_2(64) = 6$ want $2^6 = 64$
+
+    b) $\log(0,01) = -2$ want $10^{-2} = 0,01$
+
+    c) $\log_5(\frac{1}{25}) = -2$ want $5^{-2} = \frac{1}{25}$'
+  youdo: 'Bereken:
+
+    a) $\log_3(81)$
+
+    b) $\log(1000)$
+
+    c) $\log_4(\frac{1}{16})$'
+  youdo_uitwerking: 'a) $\log_3(81) = 4$ want $3^4 = 81$
+
+    b) $\log(1000) = 3$ want $10^3 = 1000$
+
+    c) $\log_4(\frac{1}{16}) = -2$ want $4^{-2} = \frac{1}{16}$'

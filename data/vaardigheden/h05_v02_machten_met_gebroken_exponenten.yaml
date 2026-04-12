@@ -1,0 +1,26 @@
+hoofdstuk: 5
+hoofdstuk_naam: H5 Functies en vergelijkingen
+vaardigheid: Machten met gebroken exponenten
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Bereken zonder rekenmachine:
+
+    a) $16^{\frac{3}{4}}$
+
+    b) $27^{-\frac{2}{3}}$'
+  ido_uitwerking: 'a) $16^{\frac{3}{4}} = (16^{\frac{1}{4}})^3 = 2^3 = 8$
+
+
+    b) $27^{-\frac{2}{3}} = \frac{1}{27^{\frac{2}{3}}} = \frac{1}{(27^{\frac{1}{3}})^2}
+    = \frac{1}{9}$'
+  youdo: 'Bereken zonder rekenmachine:
+
+    a) $32^{\frac{2}{5}}$
+
+    b) $8^{-\frac{4}{3}}$'
+  youdo_uitwerking: 'a) $32^{\frac{2}{5}} = (32^{\frac{1}{5}})^2 = 2^2 = 4$
+
+
+    b) $8^{-\frac{4}{3}} = \frac{1}{(8^{\frac{1}{3}})^4} = \frac{1}{2^4} = \frac{1}{16}$'

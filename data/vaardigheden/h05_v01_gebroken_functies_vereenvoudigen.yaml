@@ -1,0 +1,11 @@
+hoofdstuk: 5
+hoofdstuk_naam: H5 Functies en vergelijkingen
+vaardigheid: Gebroken functies vereenvoudigen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Vereenvoudig: $\frac{x^2 - 4}{x + 2}$.'
+  ido_uitwerking: $\frac{(x-2)(x+2)}{x+2} = x - 2$ (mits $x \neq -2$)
+  youdo: 'Vereenvoudig: $\frac{x^2 - 9}{x - 3}$.'
+  youdo_uitwerking: $\frac{(x-3)(x+3)}{x-3} = x + 3$ (mits $x \neq 3$)

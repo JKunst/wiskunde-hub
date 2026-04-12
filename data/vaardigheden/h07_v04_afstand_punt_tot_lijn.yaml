@@ -1,0 +1,13 @@
+hoofdstuk: 7
+hoofdstuk_naam: H7 Lijnen en cirkels
+vaardigheid: Afstand punt tot lijn
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bereken de afstand van $P(1, 3)$ tot de lijn $3x + 4y - 10 = 0$.
+  ido_uitwerking: $d = \frac{|3(1) + 4(3) - 10|}{\sqrt{9+16}} = \frac{|3 + 12 - 10|}{5}
+    = \frac{5}{5} = 1$
+  youdo: Bereken de afstand van $Q(2, -1)$ tot de lijn $5x + 12y + 7 = 0$.
+  youdo_uitwerking: $d = \frac{|5(2) + 12(-1) + 7|}{\sqrt{25+144}} = \frac{|10 - 12
+    + 7|}{13} = \frac{5}{13}$

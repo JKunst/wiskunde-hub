@@ -1,0 +1,45 @@
+hoofdstuk: 4
+hoofdstuk_naam: H4 Werken met formules
+vaardigheid: Hogeregraads vergelijkingen oplossen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'Los op: $x^3 - 4x = 0$.'
+  ido_uitwerking: '$x(x^2 - 4) = 0$
+
+    $x(x-2)(x+2) = 0$
+
+
+    $x = 0$ of $x = 2$ of $x = -2$'
+  youdo: 'Los op: $x^3 - 9x = 0$.'
+  youdo_uitwerking: '$x(x^2 - 9) = 0$
+
+    $x(x-3)(x+3) = 0$
+
+
+    $x = 0$ of $x = 3$ of $x = -3$'
+- ido: 'Los op: $x^4 - 5x^2 + 4 = 0$.
+
+    Tip: substitueer $u = x^2$.'
+  ido_uitwerking: '$u^2 - 5u + 4 = 0$
+
+    $(u-1)(u-4) = 0$
+
+    $u = 1$ of $u = 4$
+
+
+    $x^2 = 1 \Rightarrow x = \pm 1$
+
+    $x^2 = 4 \Rightarrow x = \pm 2$'
+  youdo: 'Los op: $x^4 - 10x^2 + 9 = 0$.'
+  youdo_uitwerking: '$u^2 - 10u + 9 = 0$
+
+    $(u-1)(u-9) = 0$
+
+    $u = 1$ of $u = 9$
+
+
+    $x^2 = 1 \Rightarrow x = \pm 1$
+
+    $x^2 = 9 \Rightarrow x = \pm 3$'

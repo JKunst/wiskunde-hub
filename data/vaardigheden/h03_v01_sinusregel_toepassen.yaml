@@ -1,0 +1,24 @@
+hoofdstuk: 3
+hoofdstuk_naam: H3 Meetkunde
+vaardigheid: Sinusregel toepassen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: 'In $\triangle ABC$: $\angle A = 40°$, $\angle B = 60°$, $a = 10$. Bereken
+    $b$.'
+  ido_uitwerking: '$\frac{a}{\sin A} = \frac{b}{\sin B}$
+
+
+    $\frac{10}{\sin 40°} = \frac{b}{\sin 60°}$
+
+
+    $b = \frac{10 \cdot \sin 60°}{\sin 40°} \approx \frac{10 \cdot 0,866}{0,643} \approx
+    13,47$'
+  youdo: 'In $\triangle PQR$: $\angle P = 35°$, $\angle Q = 75°$, $p = 8$. Bereken
+    $q$.'
+  youdo_uitwerking: '$\frac{8}{\sin 35°} = \frac{q}{\sin 75°}$
+
+
+    $q = \frac{8 \cdot \sin 75°}{\sin 35°} \approx \frac{8 \cdot 0,966}{0,574} \approx
+    13,46$'

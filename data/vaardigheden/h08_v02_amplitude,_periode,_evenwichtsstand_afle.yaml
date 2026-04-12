@@ -1,0 +1,19 @@
+hoofdstuk: 8
+hoofdstuk_naam: H8 Goniometrische functies en vergelijkingen
+vaardigheid: Amplitude, periode, evenwichtsstand aflezen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Geef amplitude, periode en evenwichtsstand van $f(x) = 4\sin(3x) - 2$.
+  ido_uitwerking: 'Amplitude: $4$
+
+    Periode: $\frac{2\pi}{3}$
+
+    Evenwichtsstand: $y = -2$'
+  youdo: Geef amplitude, periode en evenwichtsstand van $f(x) = 5\cos(2x) + 3$.
+  youdo_uitwerking: 'Amplitude: $5$
+
+    Periode: $\frac{2\pi}{2} = \pi$
+
+    Evenwichtsstand: $y = 3$'

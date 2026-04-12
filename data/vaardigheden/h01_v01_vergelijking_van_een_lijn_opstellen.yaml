@@ -1,0 +1,36 @@
+hoofdstuk: 1
+hoofdstuk_naam: H1 Lineaire en kwadratische vormen
+vaardigheid: Vergelijking van een lijn opstellen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Stel de vergelijking op van de lijn door $(1, 3)$ en $(4, 9)$.
+  ido_uitwerking: '$a = \frac{9-3}{4-1} = \frac{6}{3} = 2$
+
+
+    $y = 2x + b$, invullen $(1,3)$: $3 = 2 + b$, dus $b = 1$.
+
+
+    $y = 2x + 1$'
+  youdo: Stel de vergelijking op van de lijn door $(2, 1)$ en $(5, 10)$.
+  youdo_uitwerking: '$a = \frac{10-1}{5-2} = 3$
+
+
+    $y = 3x + b$, invullen $(2,1)$: $1 = 6 + b$, dus $b = -5$.
+
+
+    $y = 3x - 5$'
+- ido: Stel de vergelijking op van de lijn door $(-2, 5)$ met richtingscoefficient
+    $-3$.
+  ido_uitwerking: '$y = -3x + b$, invullen $(-2, 5)$: $5 = 6 + b$, dus $b = -1$.
+
+
+    $y = -3x - 1$'
+  youdo: Stel de vergelijking op van de lijn door $(4, -1)$ met richtingscoefficient
+    $\frac{1}{2}$.
+  youdo_uitwerking: '$y = \frac{1}{2}x + b$, invullen $(4, -1)$: $-1 = 2 + b$, dus
+    $b = -3$.
+
+
+    $y = \frac{1}{2}x - 3$'

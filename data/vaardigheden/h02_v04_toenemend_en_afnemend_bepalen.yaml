@@ -1,0 +1,27 @@
+hoofdstuk: 2
+hoofdstuk_naam: H2 Veranderingen
+vaardigheid: Toenemend en afnemend bepalen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bepaal op welke intervallen $f(x) = x^3 - 3x$ stijgend en dalend is.
+  ido_uitwerking: '$f''(x) = 3x^2 - 3 = 3(x-1)(x+1)$
+
+
+    $f''(x) = 0$ voor $x = -1$ en $x = 1$
+
+
+    Stijgend: $x < -1$ en $x > 1$
+
+    Dalend: $-1 < x < 1$'
+  youdo: Bepaal op welke intervallen $f(x) = x^3 - 12x$ stijgend en dalend is.
+  youdo_uitwerking: '$f''(x) = 3x^2 - 12 = 3(x-2)(x+2)$
+
+
+    $f''(x) = 0$ voor $x = -2$ en $x = 2$
+
+
+    Stijgend: $x < -2$ en $x > 2$
+
+    Dalend: $-2 < x < 2$'

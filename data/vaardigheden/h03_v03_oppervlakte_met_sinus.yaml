@@ -1,0 +1,19 @@
+hoofdstuk: 3
+hoofdstuk_naam: H3 Meetkunde
+vaardigheid: Oppervlakte met sinus
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bereken de oppervlakte van $\triangle ABC$ met $a = 8$, $b = 6$, $\angle C
+    = 55°$.
+  ido_uitwerking: '$O = \frac{1}{2} \cdot a \cdot b \cdot \sin C$
+
+    $O = \frac{1}{2} \cdot 8 \cdot 6 \cdot \sin 55°$
+
+    $O = 24 \cdot 0,819 \approx 19,66$'
+  youdo: Bereken de oppervlakte van $\triangle PQR$ met $p = 10$, $q = 7$, $\angle
+    R = 42°$.
+  youdo_uitwerking: '$O = \frac{1}{2} \cdot 10 \cdot 7 \cdot \sin 42°$
+
+    $O = 35 \cdot 0,669 \approx 23,42$'

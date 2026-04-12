@@ -1,0 +1,11 @@
+hoofdstuk: 2
+hoofdstuk_naam: H2 Veranderingen
+vaardigheid: Gemiddelde verandering berekenen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Gegeven $f(x) = x^2 + 1$. Bereken de gemiddelde verandering op $[1, 4]$.
+  ido_uitwerking: $\frac{f(4) - f(1)}{4 - 1} = \frac{17 - 2}{3} = 5$
+  youdo: Gegeven $f(x) = x^2 - 3$. Bereken de gemiddelde verandering op $[2, 5]$.
+  youdo_uitwerking: $\frac{f(5) - f(2)}{5 - 2} = \frac{22 - 1}{3} = 7$

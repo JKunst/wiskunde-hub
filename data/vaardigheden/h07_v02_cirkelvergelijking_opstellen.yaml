@@ -1,0 +1,12 @@
+hoofdstuk: 7
+hoofdstuk_naam: H7 Lijnen en cirkels
+vaardigheid: Cirkelvergelijking opstellen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Stel de vergelijking op van de cirkel met middelpunt $(3, -2)$ en straal 4.
+  ido_uitwerking: $(x - 3)^2 + (y + 2)^2 = 16$
+  youdo: Stel de vergelijking op van de cirkel met middelpunt $(-1, 5)$ en straal
+    7.
+  youdo_uitwerking: $(x + 1)^2 + (y - 5)^2 = 49$

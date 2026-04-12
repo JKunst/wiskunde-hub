@@ -1,0 +1,23 @@
+hoofdstuk: 1
+hoofdstuk_naam: H1 Lineaire en kwadratische vormen
+vaardigheid: Top van een parabool bepalen
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bepaal de top van $f(x) = x^2 - 6x + 5$.
+  ido_uitwerking: '$x_{top} = -\frac{-6}{2 \cdot 1} = 3$
+
+
+    $y_{top} = f(3) = 9 - 18 + 5 = -4$
+
+
+    Top: $(3, -4)$'
+  youdo: Bepaal de top van $f(x) = x^2 + 4x - 1$.
+  youdo_uitwerking: '$x_{top} = -\frac{4}{2} = -2$
+
+
+    $y_{top} = f(-2) = 4 - 8 - 1 = -5$
+
+
+    Top: $(-2, -5)$'

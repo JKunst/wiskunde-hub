@@ -1,0 +1,12 @@
+hoofdstuk: 7
+hoofdstuk_naam: H7 Lijnen en cirkels
+vaardigheid: Afstand tussen twee punten
+streams:
+- h4wib
+- h5wib
+paren:
+- ido: Bereken de afstand tussen $A(1, 3)$ en $B(4, 7)$.
+  ido_uitwerking: $AB = \sqrt{(4-1)^2 + (7-3)^2} = \sqrt{9 + 16} = \sqrt{25} = 5$
+  youdo: Bereken de afstand tussen $P(-2, 1)$ en $Q(3, 13)$.
+  youdo_uitwerking: $PQ = \sqrt{(3-(-2))^2 + (13-1)^2} = \sqrt{25 + 144} = \sqrt{169}
+    = 13$
