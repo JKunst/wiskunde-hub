@@ -12,6 +12,13 @@ st.title("Vaardigheden – I do / You do")
 
 sel = sidebar_filters(key_prefix="va_")
 
+
+def fmt(text: str) -> str:
+    """Force line breaks in markdown by adding trailing double-space."""
+    if not text:
+        return ""
+    return text.replace("\n", "  \n")
+
 # --- Load vaardigheden ---
 VAARD_DIR = Path(__file__).resolve().parent.parent / "data" / "vaardigheden"
 
@@ -53,9 +60,9 @@ else:
                     '<strong>I do (docent)</strong></div>',
                     unsafe_allow_html=True,
                 )
-                st.markdown(paar.get("ido", ""))
+                st.markdown(fmt(paar.get("ido", "")))
                 with st.expander("Toon uitwerking"):
-                    st.markdown(paar.get("ido_uitwerking", ""))
+                    st.markdown(fmt(paar.get("ido_uitwerking", "")))
 
             with col_youdo:
                 st.markdown(
@@ -64,9 +71,9 @@ else:
                     '<strong>You do (leerling)</strong></div>',
                     unsafe_allow_html=True,
                 )
-                st.markdown(paar.get("youdo", ""))
+                st.markdown(fmt(paar.get("youdo", "")))
                 with st.expander("Toon uitwerking"):
-                    st.markdown(paar.get("youdo_uitwerking", ""))
+                    st.markdown(fmt(paar.get("youdo_uitwerking", "")))
 
             st.markdown("")  # spacing
 
